@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>철권: 강철의 결투</title>
+    <link rel="stylesheet" href="fight.css">
+</head>
+<body>
+    <main class="game-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="철권 홈"><span class="brand-mark">鉄</span><span>IRON <b>CLASH</b><small>강철의 결투</small></span></a>
+            <div class="top-tag"><i></i> KING OF THE IRON FIST</div>
+            <button id="sound-toggle" class="sound-button" aria-label="사운드 켜기">♫ <span>사운드 켜기</span></button>
+        </header>
+
+        <section class="arena" aria-label="격투 경기장">
+            <canvas id="game-canvas"></canvas>
+            <div class="arena-vignette"></div>
+            <div class="hud">
+                <div class="fighter-hud fighter-hud-left">
+                    <div class="fighter-name"><span class="country">KR</span><span><b id="player-name">KANG MIN</b><small id="player-title">YOUR FIGHTER</small></span></div>
+                    <div class="health-track"><div id="health-one" class="health-fill"></div><span class="health-shine"></span></div>
+                    <div class="hud-bottom"><span id="wins-one" class="win-dots"></span><span>PLAYER 1</span></div>
+                </div>
+                <div class="match-center"><div class="round-label">ROUND <b id="round-number">1</b></div><div id="timer" class="timer">60</div><div class="round-caption">FIGHT!</div></div>
+                <div class="fighter-hud fighter-hud-right">
+                    <div class="fighter-name"><span><b id="enemy-name">선생님</b><small id="enemy-title">THE DOJO MASTER</small></span><span id="enemy-badge" class="country">師範</span></div>
+                    <div class="health-track"><div id="health-two" class="health-fill"></div><span class="health-shine"></span></div>
+                    <div class="hud-bottom"><span id="wins-two" class="win-dots"></span><span id="opponent-label">CPU</span></div>
+                </div>
+            </div>
+            <div class="stage-title"><span id="stage-location">도장 · 지하 수련장</span><b id="stage-name">THE OLD DOJO</b></div>
+            <div id="round-callout" class="round-callout"><span>ROUND 1</span><b>READY?</b></div>
+            <div id="toast" class="toast"></div>
+            <div id="combo-banner" class="combo-banner"><strong id="combo-count">2</strong><span><b>HIT COMBO</b><small id="combo-owner">PLAYER 1</small></span><em id="combo-damage">14 DAMAGE</em></div>
+            <div class="mobile-controls" aria-label="터치 조작">
+                <div class="mobile-move"><button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button><button data-key="ArrowUp">▲</button></div>
+                <div class="mobile-attacks"><button data-key="KeyA">P</button><button data-key="KeyZ">K</button><button data-key="KeyL">★</button></div>
+            </div>
+        </section>
+
+        <footer class="bottom-panel">
+            <div class="control-group"><span class="section-label">조작 방법</span><div class="controls-line"><span><kbd>←</kbd><kbd>→</kbd> 이동</span><span><kbd>↑</kbd> 점프</span><span><kbd>↓</kbd> 앉기</span><span><kbd>A</kbd><kbd>S</kbd> 주먹</span><span><kbd>Z</kbd><kbd>X</kbd> 발차기</span><span><kbd>L</kbd> 필살기</span><span><kbd>Shift</kbd> 방어</span></div></div>
+            <div class="footer-actions"><button id="restart-button" class="restart-button">↻ <span>다시 하기</span></button></div>
+        </footer>
+    </main>
+
+    <div id="start-screen" class="screen-overlay">
+        <div class="menu-card">
+            <div class="eyebrow"><span></span> THE TOURNAMENT BEGINS</div>
+            <div class="title-lockup"><span class="title-kanji">鉄拳</span><span class="title-sub">IRON<br>CLASH</span></div>
+            <p class="menu-kicker">운명을 가르는 한판 승부</p>
+            <h1>최강의 자리를<br><em>쟁취하라.</em></h1>
+            <p class="menu-description">주먹과 발차기로 상대를 제압하고<br>네 명의 보스를 차례로 꺾으세요.</p>
+            <div class="stage-picker"><div class="stage-picker-label">라운드 선택 <span>SELECT STAGE</span></div>
+                <div class="stage-options">
+                    <button class="stage-option selected" data-stage="1"><b>01</b><span>선생님</span><small>DOJO</small></button>
+                    <button class="stage-option" data-stage="2"><b>02</b><span>교감쌤</span><small>VICE PRINCIPAL</small></button>
+                    <button class="stage-option" data-stage="3"><b>03</b><span>교장쌤</span><small>PRINCIPAL</small></button>
+                    <button class="stage-option" data-stage="4"><b>04</b><span>대한민국 원수</span><small>FINAL BOSS</small></button>
+                </div>
+            </div>
+            <div class="customizer">
+                <div class="stage-picker-label">내 캐릭터 꾸미기 <span>FIGHTER CUSTOMIZE</span></div>
+                <div class="custom-name-row"><input id="fighter-name" type="text" maxlength="12" value="KANG MIN" aria-label="캐릭터 이름"><div class="color-swatches" aria-label="캐릭터 색상">
+                    <button class="color-swatch selected" data-color="#db4537" style="--swatch:#db4537" aria-label="빨강"></button>
+                    <button class="color-swatch" data-color="#3987b7" style="--swatch:#3987b7" aria-label="파랑"></button>
+                    <button class="color-swatch" data-color="#d6a540" style="--swatch:#d6a540" aria-label="금색"></button>
+                    <button class="color-swatch" data-color="#8d62b7" style="--swatch:#8d62b7" aria-label="보라"></button>
+                    <button class="color-swatch" data-color="#35a68f" style="--swatch:#35a68f" aria-label="청록"></button>
+                </div></div>
+                <div class="style-options">
+                    <button class="style-option selected" data-style="fighter">격투가</button>
+                    <button class="style-option" data-style="gi">도복</button>
+                    <button class="style-option" data-style="street">스트리트</button>
+                </div>
+            </div>
+            <button id="start-button" class="primary-button">대전 시작 <span>→</span></button>
+            <div class="menu-foot"><span>1P <b>방향키 이동 · A/S 주먹 · Z/X 발차기</b></span><span>4단계 보스 도전</span></div>
+        </div>
+        <div class="menu-side-note">FIGHT<br>WITH<br>HONOR <span>— 01</span></div>
+    </div>
+    <script src="fight.js"></script>
+</body>
+</html>
