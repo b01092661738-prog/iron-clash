@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="철권: 강철의 결투 — 브라우저에서 바로 즐기는 한국어 격투 게임 프로젝트 소개">
+  <title>Iron Clash — 프로젝트 소개</title>
+  <link rel="stylesheet" href="slides.css">
+</head>
+<body>
+  <main class="deck" aria-label="철권: 강철의 결투 프로젝트 발표 자료">
+    <div class="topline">
+      <a class="wordmark" href="../index.html" aria-label="게임으로 돌아가기"><span class="wordmark-icon">鉄</span> IRON <b>CLASH</b></a>
+      <span class="topline-label">PROJECT STORY <i></i> WHAT · WHY · WHEN</span>
+      <button class="fullscreen-button" type="button" aria-label="전체 화면 전환" title="전체 화면 (F)">⛶</button>
+    </div>
+
+    <section class="slide slide-cover is-active" aria-label="표지" aria-hidden="false">
+      <div class="cover-copy">
+        <p class="eyebrow reveal">A BROWSER FIGHTING GAME</p>
+        <h1 class="reveal">한 판이면 이해되는<br><em>브라우저 격투 게임</em></h1>
+        <p class="cover-description reveal">설치 없이 시작하고, 네 명의 보스에 도전하는<br>한국어 격투 게임 프로토타입을 소개합니다.</p>
+        <div class="cover-actions reveal">
+          <button class="button button-primary" data-goto="1">프로젝트 알아보기 <span>→</span></button>
+          <a class="button button-quiet" href="../index.html">게임 직접 해보기 ↗</a>
+        </div>
+        <div class="cover-tags reveal"><span>HTML CANVAS</span><span>VANILLA JS</span><span>NO INSTALL</span></div>
+      </div>
+      <figure class="cover-visual reveal">
+        <img src="assets/gameplay.png" alt="철권: 강철의 결투 실제 플레이 화면. 두 파이터와 체력 바, 콤보 표시가 보입니다.">
+        <figcaption><i></i> ROUND 01 <span>실제 게임 화면</span></figcaption>
+        <div class="cover-stamp">IRON<br>CLASH</div>
+      </figure>
+      <span class="slide-index-watermark">01</span>
+    </section>
+
+    <section class="slide" aria-label="WHAT — 어떤 프로젝트인가" aria-hidden="true">
+      <div class="slide-inner split-layout">
+        <div class="text-column">
+          <p class="eyebrow reveal"><span class="eyebrow-index">01</span> WHAT — WHAT IS IT?</p>
+          <h2 class="reveal">무엇을 만들었나요?</h2>
+          <p class="lead reveal">브라우저에서 바로 실행되는<br><em>한국어 1:1 격투 게임</em>입니다.</p>
+          <p class="body-copy reveal">별도 설치나 게임 엔진 없이, HTML Canvas와 JavaScript로 파이터를 그리고 전투를 진행합니다.</p>
+          <div class="stat-row reveal">
+            <div><b>04</b><span>보스 단계</span></div>
+            <div><b>60<span class="unit">초</span></b><span>라운드 타이머</span></div>
+            <div><b>02</b><span>조작 방식</span></div>
+          </div>
+        </div>
+        <figure class="screen-card reveal">
+          <img src="assets/game-menu.png" alt="게임 시작 화면. 보스 단계 선택, 파이터 이름과 복장 및 색상 꾸미기가 있습니다.">
+          <figcaption><span>01 / 시작 화면</span><span>선택하고 바로 대전</span></figcaption>
+          <span class="screen-card-label">THE GAME</span>
+        </figure>
+      </div>
+      <span class="slide-index-watermark">02</span>
+    </section>
+
+    <section class="slide" aria-label="WHY — 이 프로젝트를 소개하는 이유" aria-hidden="true">
+      <div class="slide-inner">
+        <p class="eyebrow reveal"><span class="eyebrow-index">02</span> WHY — THE DESIGN IDEA</p>
+        <h2 class="reveal">왜 이런 방식으로 만들었나요?</h2>
+        <p class="section-intro reveal">README에 담긴 기능을 한 가지 목표로 묶으면,<br><em>시작은 쉽게, 도전은 계속하고 싶게.</em></p>
+        <div class="reason-grid">
+          <article class="reason-card reveal">
+            <span class="reason-number">01</span>
+            <div class="reason-icon">↗</div>
+            <h3>시작의 문턱 낮추기</h3>
+            <p>브라우저에서 열면 바로 플레이.<br>설치와 빌드 과정은 필요 없습니다.</p>
+            <span class="card-foot">OPEN &amp; PLAY</span>
+          </article>
+          <article class="reason-card reason-card-featured reveal">
+            <span class="reason-number">02</span>
+            <div class="reason-icon">✳</div>
+            <h3>내 캐릭터로 몰입하기</h3>
+            <p>이름, 색상, 복장을 바꿔<br>나만의 파이터를 만들어 보세요.</p>
+            <span class="card-foot">MAKE IT YOURS</span>
+          </article>
+          <article class="reason-card reveal">
+            <span class="reason-number">03</span>
+            <div class="reason-icon">↑</div>
+            <h3>다음 단계에 도전하기</h3>
+            <p>점점 강해지는 네 명의 보스가<br>다음 라운드의 목표가 됩니다.</p>
+            <span class="card-foot">ONE MORE ROUND</span>
+          </article>
+        </div>
+        <p class="source-note reveal">* 프로젝트의 기능을 바탕으로 정리한 디자인 의도입니다.</p>
+      </div>
+      <span class="slide-index-watermark">03</span>
+    </section>
+
+    <section class="slide" aria-label="HOW — 게임 진행 방법" aria-hidden="true">
+      <div class="slide-inner">
+        <p class="eyebrow reveal"><span class="eyebrow-index">03</span> HOW — THREE SIMPLE STEPS</p>
+        <h2 class="reveal">플레이 방법은 간단합니다.</h2>
+        <p class="section-intro reveal">꾸미고, 고르고, 연계 공격으로 승리하세요.</p>
+        <div class="steps">
+          <article class="step-card reveal">
+            <span class="step-count">STEP 01</span>
+            <div class="fighter-preview fighter-preview-one"><span></span><i></i></div>
+            <h3>파이터 꾸미기</h3>
+            <p>이름 · 복장 · 강조 색상을 선택</p>
+          </article>
+          <div class="step-connector reveal" aria-hidden="true">⟶</div>
+          <article class="step-card reveal">
+            <span class="step-count">STEP 02</span>
+            <div class="stage-preview"><span>01</span><span>02</span><span>03</span><span>04</span></div>
+            <h3>도전할 라운드 선택</h3>
+            <p>네 명의 보스 중 원하는 단계부터</p>
+          </article>
+          <div class="step-connector reveal" aria-hidden="true">⟶</div>
+          <article class="step-card reveal">
+            <span class="step-count">STEP 03</span>
+            <div class="combo-preview"><span>JAB</span><b>→</b><span>KICK</span><b>→</b><strong>COMBO!</strong></div>
+            <h3>공격을 이어 콤보</h3>
+            <p>타이밍에 맞춰 다음 기술을 입력</p>
+          </article>
+        </div>
+        <div class="tip-line reveal"><span>TIP</span> 공격 중 다음 공격 키를 누르면 연계가 예약됩니다.</div>
+      </div>
+      <span class="slide-index-watermark">04</span>
+    </section>
+
+    <section class="slide" aria-label="WHEN — 한 판의 흐름과 도전 단계" aria-hidden="true">
+      <div class="slide-inner split-layout when-layout">
+        <div class="text-column">
+          <p class="eyebrow reveal"><span class="eyebrow-index">04</span> WHEN — THE MATCH RHYTHM</p>
+          <h2 class="reveal">언제, 어떤 흐름으로<br>플레이하나요?</h2>
+          <p class="lead reveal">한 라운드는 <em>60초.</em><br>승리하면 다음 보스가 기다립니다.</p>
+          <p class="body-copy reveal">원하는 단계부터 시작할 수 있고, 보스마다 체력과 공격력, AI 반응이 달라집니다. 잠깐의 한 판도, 연속 도전도 가능합니다.</p>
+          <div class="round-clock reveal"><span class="clock-ring">60<small>SEC</small></span><span>시간이 다 되면 남은 체력으로 승부를 가립니다.</span></div>
+        </div>
+        <div class="boss-journey reveal">
+          <div class="journey-heading"><span>THE BOSS JOURNEY</span><span>01 — 04</span></div>
+          <div class="journey-line">
+            <article><span class="boss-dot">01</span><div><small>THE DOJO MASTER</small><b>선생님</b></div><i>도장</i></article>
+            <article><span class="boss-dot">02</span><div><small>VICE PRINCIPAL</small><b>교감쌤</b></div><i>체육관</i></article>
+            <article><span class="boss-dot">03</span><div><small>THE PRINCIPAL</small><b>교장쌤</b></div><i>중앙 홀</i></article>
+            <article class="final-boss"><span class="boss-dot">04</span><div><small>FINAL BOSS</small><b>대한민국 원수</b></div><i>최후의 결전</i></article>
+          </div>
+          <div class="difficulty-caption"><span>난이도</span><div><i></i><i></i><i></i><i></i></div><span>상승</span></div>
+        </div>
+      </div>
+      <span class="slide-index-watermark">05</span>
+    </section>
+
+    <section class="slide" aria-label="실제 전투 화면과 콤보 시스템" aria-hidden="true">
+      <div class="slide-inner fight-layout">
+        <div class="fight-heading">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-index">05</span> IN THE ARENA</p>
+            <h2 class="reveal">연계가 만드는 한 방.</h2>
+          </div>
+          <p class="fight-intro reveal">공격 적중 → 콤보 누적 →<br>다음 기술로 더 큰 피해!</p>
+        </div>
+        <figure class="fight-screen reveal">
+          <img src="assets/gameplay.png" alt="게임 대전 중 실제 캡처. 플레이어와 보스가 싸우고 화면 오른쪽에 2 HIT COMBO와 33 DAMAGE가 표시됩니다.">
+          <figcaption><span><i></i> LIVE MATCH CAPTURE</span><span>ROUND 1 · 2 HIT COMBO</span></figcaption>
+        </figure>
+        <div class="fight-facts">
+          <div class="reveal"><b>01</b><span>주먹·발차기·필살기</span></div>
+          <div class="reveal"><b>02</b><span>콤보와 누적 피해 표시</span></div>
+          <div class="reveal"><b>03</b><span>방어와 CPU 보스 AI</span></div>
+        </div>
+      </div>
+      <span class="slide-index-watermark">06</span>
+    </section>
+
+    <section class="slide" aria-label="키보드와 모바일 조작" aria-hidden="true">
+      <div class="slide-inner split-layout controls-layout">
+        <div class="text-column">
+          <p class="eyebrow reveal"><span class="eyebrow-index">06</span> CONTROLS — PICK YOUR STYLE</p>
+          <h2 class="reveal">키보드도, 터치도<br>준비되어 있어요.</h2>
+          <p class="body-copy reveal">데스크톱에서는 익숙한 키보드로, 모바일에서는 화면 터치 버튼으로 전투를 이어갑니다.</p>
+          <div class="control-groups reveal">
+            <div class="control-group">
+              <span class="control-label">이동과 회피</span>
+              <div class="key-line"><kbd>←</kbd><kbd>→</kbd><span>이동</span></div>
+              <div class="key-line"><kbd>↑</kbd><span>점프</span><kbd>↓</kbd><span>앉기</span></div>
+            </div>
+            <div class="control-group">
+              <span class="control-label">공격과 방어</span>
+              <div class="key-line"><kbd>A</kbd><kbd>S</kbd><span>주먹</span><kbd>Z</kbd><kbd>X</kbd><span>발차기</span></div>
+              <div class="key-line"><kbd>L</kbd><span>필살기</span><kbd>SHIFT</kbd><span>방어</span></div>
+            </div>
+          </div>
+          <p class="control-foot reveal"><kbd>R</kbd> 다시 시작 <span>·</span> <kbd>ESC</kbd> 일시 정지</p>
+        </div>
+        <figure class="screen-card controls-image reveal">
+          <img src="assets/gameplay.png" alt="게임 화면 아래에 키보드 조작 안내가 표시된 대전 화면">
+          <figcaption><span>KEYBOARD + TOUCH</span><span>기기에 맞춰 플레이</span></figcaption>
+          <div class="touch-badge"><span>◀</span><span>▶</span><span>▲</span><span>P</span><span>K</span><span>★</span></div>
+        </figure>
+      </div>
+      <span class="slide-index-watermark">07</span>
+    </section>
+
+    <section class="slide" aria-label="사용 기술과 실행 방식" aria-hidden="true">
+      <div class="slide-inner">
+        <p class="eyebrow reveal"><span class="eyebrow-index">07</span> UNDER THE HOOD</p>
+        <h2 class="reveal">작지만, 전부 직접 그린 게임.</h2>
+        <p class="section-intro reveal">프레임마다 Canvas에 그리는 순수 웹 기술 기반의 프로토타입입니다.</p>
+        <div class="tech-stack">
+          <article class="tech-card reveal"><span class="tech-icon">CANVAS</span><h3>HTML5 Canvas</h3><p>경기장, 파이터, 이펙트를<br>캔버스에 렌더링</p><span class="tech-role">DRAW THE FIGHT</span></article>
+          <article class="tech-card tech-card-main reveal"><span class="tech-icon">JS</span><h3>Vanilla JavaScript</h3><p>전투 판정, 키 입력,<br>보스 AI와 콤보 처리</p><span class="tech-role">POWER THE GAME</span></article>
+          <article class="tech-card reveal"><span class="tech-icon">CSS</span><h3>CSS</h3><p>메뉴, HUD, 반응형<br>화면 구성과 애니메이션</p><span class="tech-role">STYLE THE EXPERIENCE</span></article>
+        </div>
+        <div class="build-banner reveal"><span class="build-dot"></span><b>설치 없이</b><span>index.html을 브라우저에서 열면 플레이할 수 있습니다.</span><a href="../README.md">README 보기 ↗</a></div>
+      </div>
+      <span class="slide-index-watermark">08</span>
+    </section>
+
+    <section class="slide slide-outro" aria-label="프로젝트 체험하기" aria-hidden="true">
+      <div class="outro-glow"></div>
+      <div class="outro-content">
+        <p class="eyebrow reveal">YOUR TURN TO FIGHT</p>
+        <h2 class="reveal">설명은 여기까지.<br><em>이제 직접 한 판!</em></h2>
+        <p class="outro-copy reveal">파이터를 꾸미고, 첫 보스를 선택하고,<br>콤보를 이어 챔피언에 도전해 보세요.</p>
+        <div class="outro-actions reveal">
+          <a class="button button-primary" href="../index.html">게임 플레이 <span>↗</span></a>
+          <a class="button button-outline" href="https://github.com/b01092661738-prog/iron-clash">GitHub 저장소 <span>↗</span></a>
+        </div>
+        <div class="outro-meta reveal"><span>IRON CLASH</span><i></i><span>HTML CANVAS · CSS · JAVASCRIPT</span></div>
+      </div>
+      <span class="outro-kanji">鉄</span>
+      <span class="slide-index-watermark">09</span>
+    </section>
+
+    <footer class="deck-controls">
+      <button class="nav-button prev-button" type="button" aria-label="이전 슬라이드">←</button>
+      <div class="slide-dots" role="group" aria-label="슬라이드 선택"></div>
+      <span class="slide-counter"><b>01</b><i>/</i>09</span>
+      <button class="nav-button next-button" type="button" aria-label="다음 슬라이드">→</button>
+      <span class="keyboard-hint">← → 이동 <kbd>F</kbd> 전체 화면</span>
+    </footer>
+    <div class="progress-track" aria-hidden="true"><span class="progress-bar"></span></div>
+  </main>
+  <script src="slides.js"></script>
+</body>
+</html>
